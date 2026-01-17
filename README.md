@@ -1,1 +1,2 @@
 # NYSE-Sim
+Implemented a full NYSE-style trading engine in Python that ingests timestamped buy/sell orders and executes price–time priority matching with partial fills, same-user restrictions, and multi-level tie-break rules (stock name, price, then user ID). It also generates a chronological transaction log and supports analytical queries for executed vs. remaining volume globally and per-user at any given time.
